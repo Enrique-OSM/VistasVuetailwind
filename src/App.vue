@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import HelloWorld from './components/HelloWorld.vue'
+import HexagonCard from './components/HexagonCard.vue'
 </script>
 
 <template>
@@ -14,4 +15,14 @@ import HelloWorld from './components/HelloWorld.vue'
   </div>
   <p class="text-3xl font-bold text-center">hola</p>
   <HelloWorld msg="Vite + Vue" />
+  <div class="">
+      <HexagonCard 
+        width="200px" 
+        height="180px" 
+        backgroundColor="#a0c4ff" 
+        borderColor="#0000ff" 
+        borderWidth="3px" 
+        content="Custom Hexagon" 
+    />
+  </div>
 </template>
