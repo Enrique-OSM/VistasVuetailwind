@@ -32,12 +32,7 @@ const props = defineProps({
       class="relative z-10 w-full h-full flex flex-col items-center justify-center p-4"
       style="clip-path: polygon(0% 50%, 25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%);"
     >
-      <slot>
-        <div class="text-center">
-          <span class="block font-bold text-gray-800">Flat</span>
-          <span class="text-xs text-gray-600">Top</span>
-        </div>
-      </slot>
+      <slot></slot>
     </div>
   </div>
 </template>
